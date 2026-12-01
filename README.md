@@ -25,22 +25,37 @@
 ## 🛠️ Tecnologias
 
 <p>
-  <img src="https://skillicons.dev/icons?i=html,css,js,python,java,cpp,dart,nodejs,express,mysql,flutter,git,github" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,python,java,cpp,dart,kotlin,nodejs,express,mysql,sqlite,firebase,flutter,git,github" />
 </p>
 
-**Desenvolvimento:** HTML5 • CSS3 • JavaScript • Python • Java • C++ • Dart
+**Desenvolvimento:** HTML5 • CSS3 • JavaScript • Python • Java • C++ • Dart • Kotlin
 
-**Backend:** Node.js • Express.js • APIs REST • JWT • Bcrypt
+**Backend:** Node.js • Express.js • APIs REST • JWT • Bcrypt • Firebase
 
-**Banco de dados:** MySQL • SQL Server • SQL • CRUD
+**Banco de dados:** MySQL • SQL Server • SQLite • Cloud Firestore • SQL • CRUD
 
-**Mobile:** Flutter • Dart • Android Studio
+**Mobile:** Flutter • Dart • Kotlin • Android Studio
 
 **Ferramentas:** Git • GitHub • VS Code • Insomnia • Netlify • Render
 
 ---
 
 # 🚀 Projetos em destaque
+
+## 📱 Sistema de Tarefas Mobile
+
+Aplicativo mobile para gerenciamento de tarefas diárias, combinando **armazenamento local offline com sincronização em nuvem**.
+
+🔹 CRUD completo de tarefas  
+🔹 Armazenamento local e funcionamento offline ágil com SQLite  
+🔹 Autenticação segura de usuários com Firebase  
+🔹 Sincronização de dados na nuvem  
+
+**Tecnologias:** Flutter • Dart • SQLite • Firebase
+
+🔗 **[Código no GitHub](https://github.com/GabrielaDias01/sistema_tarefas_mobile)**
+
+---
 
 ## 🛒 GVendix
 
@@ -81,10 +96,10 @@ Sistema Web desenvolvido para uma academia, com **autenticação, banco de dados
 ## 📚 Atualmente estudando
 
 <p>
-  <img src="https://skillicons.dev/icons?i=flutter,dart,cpp" />
+  <img src="https://skillicons.dev/icons?i=flutter,dart,kotlin,firebase,cpp" />
 </p>
 
-**Flutter • Dart • C++ • APIs • Banco de Dados • Lógica de Programação**
+**Flutter • Dart • Kotlin • Firebase • C++ • APIs • Banco de Dados • Lógica de Programação**
 
 ---
 
